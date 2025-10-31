@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirm Password - EcoAI Monitor</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="shortcut icon" href="E:\Project\Images\robot icon.png" type="image/x-icon" /> 
+  <link rel="stylesheet" href="E:\Project\CSS\Confirmpass_page.css"/>
+</head>
+<body>
+  <header>
+    <h1>EcoAI Monitor 🤖</h1>
+    <nav>
+      <a href="E:\Project\HTML\Front_page.html"><i class="fas fa-home"></i> Home</a>
+      <a href="E:\Project\HTML\Login_page.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+    </nav>
+  </header>
+  <div class="forgot-container">
+    <div class="forgot-box">
+      <h2><i class="fas fa-lock"></i> Reset Password</h2>
+      <p class="info-text">Create and confirm your new password below.</p>
+
+      <div class="wrapper">
+        <div class="input-box">
+          <input id="create_pw" type="password" required />
+          <label>Create password</label>
+        </div>
+
+        <div class="input-box">
+          <input id="confirm_pw" type="password" required disabled />
+          <label>Confirm password</label>
+          <i class="fas fa-eye-slash show"></i>
+        </div>
+
+        <div class="alert">
+          <i class="fas fa-exclamation-circle error"></i>
+          <span class="text">Enter at least 8 characters</span>
+        </div>
+
+        <div class="input-box button">
+          <input id="button" type="button" value="Confirm Password" disabled />
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>© 2025 EcoAI Monitor. All Rights Reserved.</footer>
+
+  <script src="E:\Project\JS\ConfirmPass_page.js"></script>
+</body>
+</html>
